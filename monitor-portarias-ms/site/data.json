@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T20:43:59+00:00",
+  "updated_at": "2026-12-01T02:42:17+00:00",
   "records": [
     {
       "source": "Ministério da Saúde — gov.br",
@@ -213,6 +213,26 @@
       "deadline": "",
       "snippet": "Estabelece, nos termos da Resolução da Diretoria Colegiada-RDC nº 945, de 29 de novembro de 2024, a lista de Autoridades Reguladoras Estrangeiras Equivalentes (AREE) e detalha os critérios para a aplicação do procedimento otimizado de análise por reliance e por avaliação de risco de petições de Dossiê de Desenvolvimento Clínico de Medicamento (DDCM), Dossiê...",
       "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=INM&numeroAto=00000480&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=9434&cod_modulo=310&pesquisa=true"
+    },
+    {
+      "source": "Secretaria de Estado de Saúde de Minas Gerais",
+      "agency": "Secretaria de Estado de Saúde de Minas Gerais",
+      "number": "Não identificado",
+      "date": "2026-11-30",
+      "title": "Divinópolis e outros municípios do centro-oeste de Minas Gerais se mobilizam no Dia D contra o Aedes",
+      "ementa": "Com adesão de 90,7% dos municípios mineiros, e 48 dos 54 municípios da macrorregião de Saúde Oeste, foi realizado no […]",
+      "type": "outros",
+      "theme": [
+        "Vigilância epidemiológica e imunização"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "Com adesão de 90,7% dos municípios mineiros, e 48 dos 54 municípios da macrorregião de Saúde Oeste, foi realizado no […]",
+      "url": "https://www.saude.mg.gov.br/noticias/divinopolis-e-outros-municipios-do-centro-oeste-de-minas-gerais-se-mobilizam-no-dia-d-contra-o-aedes/"
     }
   ]
 }
