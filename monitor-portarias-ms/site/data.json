@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T15:09:57+00:00",
+  "updated_at": "2026-12-04T21:01:24+00:00",
   "records": [
     {
       "source": "Ministério da Saúde — gov.br",
@@ -233,6 +233,27 @@
       "deadline": "",
       "snippet": "Com adesão de 90,7% dos municípios mineiros, e 48 dos 54 municípios da macrorregião de Saúde Oeste, foi realizado no […]",
       "url": "https://www.saude.mg.gov.br/noticias/divinopolis-e-outros-municipios-do-centro-oeste-de-minas-gerais-se-mobilizam-no-dia-d-contra-o-aedes/"
+    },
+    {
+      "source": "Secretaria de Estado de Saúde de Minas Gerais",
+      "agency": "Secretaria de Estado de Saúde de Minas Gerais",
+      "number": "Não identificado",
+      "date": "2026-12-04",
+      "title": "Prevenção contra o HIV passa a ter entrega automatizada de medicamentos em Montes Claros",
+      "ementa": "Como parte integrante da estratégia da Secretaria de Estado de Saúde de Minas Gerais (SES-MG) de ampliar o acesso da […]",
+      "type": "habilitação",
+      "theme": [
+        "Vigilância sanitária",
+        "Medicamentos e farmácia"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "Como parte integrante da estratégia da Secretaria de Estado de Saúde de Minas Gerais (SES-MG) de ampliar o acesso da […]",
+      "url": "https://www.saude.mg.gov.br/noticias/prevencao-contra-o-hiv-passa-a-ter-entrega-automatizada-de-medicamentos-em-montes-claros/"
     }
   ]
 }
