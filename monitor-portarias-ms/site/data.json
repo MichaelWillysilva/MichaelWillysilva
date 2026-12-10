@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T23:39:09+00:00",
+  "updated_at": "2026-12-10T03:23:05+00:00",
   "records": [
     {
       "source": "Ministério da Saúde — gov.br",
@@ -254,6 +254,71 @@
       "deadline": "",
       "snippet": "Como parte integrante da estratégia da Secretaria de Estado de Saúde de Minas Gerais (SES-MG) de ampliar o acesso da […]",
       "url": "https://www.saude.mg.gov.br/noticias/prevencao-contra-o-hiv-passa-a-ter-entrega-automatizada-de-medicamentos-em-montes-claros/"
+    },
+    {
+      "source": "Secretaria de Estado de Saúde de Minas Gerais",
+      "agency": "Secretaria de Estado de Saúde de Minas Gerais",
+      "number": "Não identificado",
+      "date": "2026-12-09",
+      "title": "Montes Claros conquista certificação pela eliminação da transmissão vertical do HIV e selos ouro e bronze para hepatite e sífilis",
+      "ementa": "Com várias estratégias de trabalho implementadas nos últimos anos por meio do Sistema Único de Saúde (SUS) e com apoio […]",
+      "type": "outros",
+      "theme": [
+        "Vigilância sanitária",
+        "Serviços de saúde",
+        "Vigilância epidemiológica e imunização"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "Com várias estratégias de trabalho implementadas nos últimos anos por meio do Sistema Único de Saúde (SUS) e com apoio […]",
+      "url": "https://www.saude.mg.gov.br/noticias/montes-claros-conquista-certificacao-pela-eliminacao-da-transmissao-vertical-do-hiv-e-selos-ouro-e-bronze-para-hepatite-e-sifilis/"
+    },
+    {
+      "source": "Secretaria de Estado de Saúde de Minas Gerais",
+      "agency": "Secretaria de Estado de Saúde de Minas Gerais",
+      "number": "Não identificado",
+      "date": "2026-12-09",
+      "title": "Prevenção ao HIV: Lideranças destacam os avanços com a entrega automatizada de medicamentos no Norte de Minas",
+      "ementa": "“A adesão dos municípios às políticas públicas implementadas pela Secretaria de Estado da Saúde de Minas Gerais (SES-MG) é fundamental […]",
+      "type": "outros",
+      "theme": [
+        "Vigilância sanitária",
+        "Medicamentos e farmácia"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "“A adesão dos municípios às políticas públicas implementadas pela Secretaria de Estado da Saúde de Minas Gerais (SES-MG) é fundamental […]",
+      "url": "https://www.saude.mg.gov.br/noticias/prevencao-ao-hiv-liderancas-destacam-os-avancos-com-a-entrega-automatizada-de-medicamentos-no-norte-de-minas/"
+    },
+    {
+      "source": "Secretaria de Estado de Saúde de Minas Gerais",
+      "agency": "Secretaria de Estado de Saúde de Minas Gerais",
+      "number": "Não identificado",
+      "date": "2026-12-09",
+      "title": "“Minas Unida contra o Aedes” movimenta municípios da Regional de Ponte Nova",
+      "ementa": "Diversas ações de mobilização social contagiaram os 30 municípios da área de abrangência da Superintendência Regional de Saúde (SRS) de […]",
+      "type": "repasse",
+      "theme": [
+        "Vigilância epidemiológica e imunização",
+        "Gestão municipal do SUS"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios",
+        "secretarias municipais"
+      ],
+      "value": "R$ 25.789.101,80",
+      "deadline": "",
+      "snippet": "Diversas ações de mobilização social contagiaram os 30 municípios da área de abrangência da Superintendência Regional de Saúde (SRS) de […]",
+      "url": "https://www.saude.mg.gov.br/noticias/minas-unida-contra-o-aedes-movimenta-municipios-da-regional-de-ponte-nova/"
     }
   ]
 }
