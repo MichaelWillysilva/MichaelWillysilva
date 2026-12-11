@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T03:23:05+00:00",
+  "updated_at": "2026-12-11T06:00:26+00:00",
   "records": [
     {
       "source": "Ministério da Saúde — gov.br",
@@ -72,6 +72,28 @@
       "deadline": "2024-07-31",
       "snippet": "Perguntas Frequentes (FAQ)",
       "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/faq"
+    },
+    {
+      "source": "Ministério da Saúde — gov.br",
+      "agency": "Ministério da Saúde",
+      "number": "Não identificado",
+      "date": "Não identificada",
+      "title": "Mais Médicos",
+      "ementa": "Mais Médicos",
+      "type": "outros",
+      "theme": [
+        "Vigilância sanitária",
+        "Medicamentos e farmácia",
+        "Vigilância epidemiológica e imunização"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "Mais Médicos",
+      "url": "https://www.gov.br/saude/pt-br/campanhas-da-saude/2026/mais-medicos"
     },
     {
       "source": "Secretaria de Estado de Saúde de Minas Gerais",
@@ -319,6 +341,29 @@
       "deadline": "",
       "snippet": "Diversas ações de mobilização social contagiaram os 30 municípios da área de abrangência da Superintendência Regional de Saúde (SRS) de […]",
       "url": "https://www.saude.mg.gov.br/noticias/minas-unida-contra-o-aedes-movimenta-municipios-da-regional-de-ponte-nova/"
+    },
+    {
+      "source": "Secretaria de Estado de Saúde de Minas Gerais",
+      "agency": "Secretaria de Estado de Saúde de Minas Gerais",
+      "number": "Não identificado",
+      "date": "2026-12-10",
+      "title": "SRS Montes Claros atualiza profissionais sobre diagnóstico e tratamento das leishmanioses",
+      "ementa": "A Superintendência Regional de Saúde (SRS) de Montes Claros realizou nesta quinta-feira, 10/12, encontro de atualização sobre diagnóstico, tratamento e […]",
+      "type": "outros",
+      "theme": [
+        "Vigilância sanitária",
+        "Vigilância epidemiológica e imunização",
+        "Gestão municipal do SUS"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios",
+        "secretarias municipais"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "A Superintendência Regional de Saúde (SRS) de Montes Claros realizou nesta quinta-feira, 10/12, encontro de atualização sobre diagnóstico, tratamento e […]",
+      "url": "https://www.saude.mg.gov.br/noticias/srs-montes-claros-atualiza-profissionais-sobre-diagnostico-e-tratamento-das-leishmanioses/"
     }
   ]
 }
