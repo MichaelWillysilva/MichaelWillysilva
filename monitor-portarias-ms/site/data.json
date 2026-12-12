@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T06:00:26+00:00",
+  "updated_at": "2026-12-12T05:59:16+00:00",
   "records": [
     {
       "source": "Ministério da Saúde — gov.br",
@@ -364,6 +364,26 @@
       "deadline": "",
       "snippet": "A Superintendência Regional de Saúde (SRS) de Montes Claros realizou nesta quinta-feira, 10/12, encontro de atualização sobre diagnóstico, tratamento e […]",
       "url": "https://www.saude.mg.gov.br/noticias/srs-montes-claros-atualiza-profissionais-sobre-diagnostico-e-tratamento-das-leishmanioses/"
+    },
+    {
+      "source": "Secretaria de Estado de Saúde de Minas Gerais",
+      "agency": "Secretaria de Estado de Saúde de Minas Gerais",
+      "number": "Não identificado",
+      "date": "2026-12-11",
+      "title": "SES-MG reúne gestores e servidores para apresentar resultados da saúde pública em Minas Gerais",
+      "ementa": "A Secretaria de Estado de Saúde de Minas Gerais (SES-MG) realiza, nesta quinta-feira e sexta-feira (10 e 11/12), o Encontro […]",
+      "type": "outros",
+      "theme": [
+        "Vigilância sanitária"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "A Secretaria de Estado de Saúde de Minas Gerais (SES-MG) realiza, nesta quinta-feira e sexta-feira (10 e 11/12), o Encontro […]",
+      "url": "https://www.saude.mg.gov.br/noticias/ses-mg-reune-gestores-e-servidores-para-apresentar-resultados-da-saude-publica-em-minas-gerais/"
     }
   ]
 }
