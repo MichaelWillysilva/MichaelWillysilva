@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T10:11:41+00:00",
+  "updated_at": "2026-12-16T06:03:39+00:00",
   "records": [
     {
       "source": "Ministério da Saúde — gov.br",
@@ -384,6 +384,30 @@
       "deadline": "",
       "snippet": "A Secretaria de Estado de Saúde de Minas Gerais (SES-MG) realiza, nesta quinta-feira e sexta-feira (10 e 11/12), o Encontro […]",
       "url": "https://www.saude.mg.gov.br/noticias/ses-mg-reune-gestores-e-servidores-para-apresentar-resultados-da-saude-publica-em-minas-gerais/"
+    },
+    {
+      "source": "Secretaria de Estado de Saúde de Minas Gerais",
+      "agency": "Secretaria de Estado de Saúde de Minas Gerais",
+      "number": "888",
+      "date": "2026-12-15",
+      "title": "Regional de Montes Claros e municípios reforçam ações para viabilizar água de qualidade para consumo humano",
+      "ementa": "Trinta municípios que integram a área de atuação da Superintendência Regional de Saúde (SRS) de Montes Claros estão sendo contemplados […]",
+      "type": "repasse",
+      "theme": [
+        "Vigilância sanitária",
+        "Alimentos",
+        "Vigilância epidemiológica e imunização",
+        "Gestão municipal do SUS"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios",
+        "secretarias municipais"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "Trinta municípios que integram a área de atuação da Superintendência Regional de Saúde (SRS) de Montes Claros estão sendo contemplados […]",
+      "url": "https://www.saude.mg.gov.br/noticias/regional-de-montes-claros-e-municipios-reforcam-acoes-para-viabilizar-agua-de-qualidade-para-consumo-humano/"
     }
   ]
 }
