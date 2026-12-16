@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:03:39+00:00",
+  "updated_at": "2026-12-16T21:16:10+00:00",
   "records": [
     {
       "source": "Ministério da Saúde — gov.br",
@@ -408,6 +408,24 @@
       "deadline": "",
       "snippet": "Trinta municípios que integram a área de atuação da Superintendência Regional de Saúde (SRS) de Montes Claros estão sendo contemplados […]",
       "url": "https://www.saude.mg.gov.br/noticias/regional-de-montes-claros-e-municipios-reforcam-acoes-para-viabilizar-agua-de-qualidade-para-consumo-humano/"
+    },
+    {
+      "source": "Secretaria de Estado de Saúde de Minas Gerais",
+      "agency": "Secretaria de Estado de Saúde de Minas Gerais",
+      "number": "Não identificado",
+      "date": "2026-12-16",
+      "title": "Minas Gerais apresenta ao Ministério da Saúde experiência pioneira de ampliação da triagem neonatal",
+      "ementa": "O secretário de Estado de Saúde de Minas Gerais, Fábio Baccheretti, e sua equipe apresentaram, nesta quarta-feira (16), ao secretário […]",
+      "type": "outros",
+      "theme": [],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "O secretário de Estado de Saúde de Minas Gerais, Fábio Baccheretti, e sua equipe apresentaram, nesta quarta-feira (16), ao secretário […]",
+      "url": "https://www.saude.mg.gov.br/noticias/minas-gerais-apresenta-ao-ministerio-da-saude-experiencia-pioneira-de-ampliacao-da-triagem-neonatal/"
     }
   ]
 }
