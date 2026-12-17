@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:16:10+00:00",
+  "updated_at": "2026-12-17T18:05:00+00:00",
   "records": [
     {
       "source": "Ministério da Saúde — gov.br",
@@ -426,6 +426,28 @@
       "deadline": "",
       "snippet": "O secretário de Estado de Saúde de Minas Gerais, Fábio Baccheretti, e sua equipe apresentaram, nesta quarta-feira (16), ao secretário […]",
       "url": "https://www.saude.mg.gov.br/noticias/minas-gerais-apresenta-ao-ministerio-da-saude-experiencia-pioneira-de-ampliacao-da-triagem-neonatal/"
+    },
+    {
+      "source": "Secretaria de Estado de Saúde de Minas Gerais",
+      "agency": "Secretaria de Estado de Saúde de Minas Gerais",
+      "number": "Não identificado",
+      "date": "2026-12-17",
+      "title": "Municípios de Betim e Contagem já colhem resultados com o Visa Digital",
+      "ementa": "Ferramenta disponibilizada pela SES-MG contribui com a modernização da Vigilância Sanitária Com o objetivo de ampliar a oferta de serviços […]",
+      "type": "habilitação",
+      "theme": [
+        "Vigilância sanitária",
+        "Serviços de saúde"
+      ],
+      "relevance": "alta",
+      "municipal_mentions": [
+        "municípios",
+        "Contagem"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "...o acesso aos processos de regularização e promover a organização do trabalho da Vigilância Sanitária, os municípios de Contagem e Betim já começaram a colher os resultados com a implantação do Visa Digital",
+      "url": "https://www.saude.mg.gov.br/noticias/municipios-de-betim-e-contagem-ja-colhem-resultados-com-o-visa-digital/"
     }
   ]
 }
