@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:05:00+00:00",
+  "updated_at": "2026-12-18T17:48:24+00:00",
   "records": [
     {
       "source": "Ministério da Saúde — gov.br",
@@ -428,6 +428,25 @@
       "url": "https://www.saude.mg.gov.br/noticias/minas-gerais-apresenta-ao-ministerio-da-saude-experiencia-pioneira-de-ampliacao-da-triagem-neonatal/"
     },
     {
+      "source": "AnvisaLegis",
+      "agency": "Agência Nacional de Vigilância Sanitária",
+      "number": "481",
+      "date": "2026-12-16",
+      "title": "Alterador Instrução Normativa Anvisa nº 481, de 16/12/2026 Altera a Instrução Normativa - IN nº 211, de 1º de março de 2023, que estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos.",
+      "ementa": "Altera a Instrução Normativa - IN nº 211, de 1º de março de 2023, que estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos.",
+      "type": "regulamentação",
+      "theme": [
+        "Vigilância sanitária",
+        "Alimentos"
+      ],
+      "relevance": "baixa",
+      "municipal_mentions": [],
+      "value": "",
+      "deadline": "",
+      "snippet": "Altera a Instrução Normativa - IN nº 211, de 1º de março de 2023, que estabelece as funções tecnológicas, os limites máximos e as condições de uso para os aditivos alimentares e os coadjuvantes de tecnologia autorizados para uso em alimentos.",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=INM&numeroAto=00000481&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=9434&cod_modulo=310&pesquisa=true"
+    },
+    {
       "source": "Secretaria de Estado de Saúde de Minas Gerais",
       "agency": "Secretaria de Estado de Saúde de Minas Gerais",
       "number": "Não identificado",
@@ -448,6 +467,116 @@
       "deadline": "",
       "snippet": "...o acesso aos processos de regularização e promover a organização do trabalho da Vigilância Sanitária, os municípios de Contagem e Betim já começaram a colher os resultados com a implantação do Visa Digital",
       "url": "https://www.saude.mg.gov.br/noticias/municipios-de-betim-e-contagem-ja-colhem-resultados-com-o-visa-digital/"
+    },
+    {
+      "source": "Secretaria de Estado de Saúde de Minas Gerais",
+      "agency": "Secretaria de Estado de Saúde de Minas Gerais",
+      "number": "Não identificado",
+      "date": "2026-12-17",
+      "title": "ESP-MG encerra 2026 com alunos em 99% dos municípios mineiros e avanços na formação para o SUS",
+      "ementa": "A Escola de Saúde Pública do Estado de Minas Gerais (ESP-MG) reuniu suas trabalhadoras e trabalhadores na última quarta-feira (16/12), […]",
+      "type": "outros",
+      "theme": [],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "A Escola de Saúde Pública do Estado de Minas Gerais (ESP-MG) reuniu suas trabalhadoras e trabalhadores na última quarta-feira (16/12), […]",
+      "url": "https://www.saude.mg.gov.br/noticias/esp-mg-encerra-2026-com-alunos-em-99-dos-municipios-mineiros-e-avancos-na-formacao-para-o-sus/"
+    },
+    {
+      "source": "AnvisaLegis",
+      "agency": "Agência Nacional de Vigilância Sanitária",
+      "number": "1049",
+      "date": "2026-12-17",
+      "title": "Vigente Resolução da Diretoria Colegiada Anvisa nº 1.049, de 17/12/2026 Dispõe sobre medidas excepcionais e temporárias para a gestão otimizada da fila de análise de pedidos de registro e pós-registro de medicamentos e produtos biológicos.",
+      "ementa": "Dispõe sobre medidas excepcionais e temporárias para a gestão otimizada da fila de análise de pedidos de registro e pós-registro de medicamentos e produtos biológicos.",
+      "type": "regulamentação",
+      "theme": [
+        "Vigilância sanitária",
+        "Medicamentos e farmácia"
+      ],
+      "relevance": "baixa",
+      "municipal_mentions": [],
+      "value": "",
+      "deadline": "",
+      "snippet": "Dispõe sobre medidas excepcionais e temporárias para a gestão otimizada da fila de análise de pedidos de registro e pós-registro de medicamentos e produtos biológicos.",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00001049&seqAto=000&valorAno=2026&orgao=RDC/DC/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=9434&cod_modulo=310&pesquisa=true"
+    },
+    {
+      "source": "AnvisaLegis",
+      "agency": "Agência Nacional de Vigilância Sanitária",
+      "number": "1050",
+      "date": "2026-12-17",
+      "title": "Alterador Resolução da Diretoria Colegiada Anvisa nº 1.050, de 17/12/2026 Altera a Resolução da Diretoria Colegiada Anvisa nº 885, de 10 de julho de 2024, para prorrogar o seu prazo de vigência.",
+      "ementa": "Altera a Resolução da Diretoria Colegiada Anvisa nº 885, de 10 de julho de 2024, para prorrogar o seu prazo de vigência.",
+      "type": "regulamentação",
+      "theme": [
+        "Vigilância sanitária"
+      ],
+      "relevance": "baixa",
+      "municipal_mentions": [],
+      "value": "",
+      "deadline": "",
+      "snippet": "Altera a Resolução da Diretoria Colegiada Anvisa nº 885, de 10 de julho de 2024, para prorrogar o seu prazo de vigência.",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00001050&seqAto=000&valorAno=2026&orgao=RDC/DC/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=9434&cod_modulo=310&pesquisa=true"
+    },
+    {
+      "source": "AnvisaLegis",
+      "agency": "Agência Nacional de Vigilância Sanitária",
+      "number": "1051",
+      "date": "2026-12-17",
+      "title": "Alterador Resolução da Diretoria Colegiada Anvisa nº 1.051, de 17/12/2026 Prorroga a vigência da Resolução de Diretoria Colegiada n° 823, de 19 de outubro de 2023.",
+      "ementa": "Prorroga a vigência da Resolução de Diretoria Colegiada n° 823, de 19 de outubro de 2023.",
+      "type": "regulamentação",
+      "theme": [
+        "Vigilância sanitária"
+      ],
+      "relevance": "baixa",
+      "municipal_mentions": [],
+      "value": "",
+      "deadline": "",
+      "snippet": "Prorroga a vigência da Resolução de Diretoria Colegiada n° 823, de 19 de outubro de 2023.",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00001051&seqAto=000&valorAno=2026&orgao=RDC/DC/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=9434&cod_modulo=310&pesquisa=true"
+    },
+    {
+      "source": "AnvisaLegis",
+      "agency": "Agência Nacional de Vigilância Sanitária",
+      "number": "482",
+      "date": "2026-12-17",
+      "title": "Alterador Instrução Normativa Anvisa nº 482, de 17/12/2026 Altera a Instrução Normativa Anvisa nº 1, de 28 de fevereiro de 2014, que dispõe sobre a lista de medicamentos liberados para importação em caráter excepcional.",
+      "ementa": "Altera a Instrução Normativa Anvisa nº 1, de 28 de fevereiro de 2014, que dispõe sobre a lista de medicamentos liberados para importação em caráter excepcional.",
+      "type": "regulamentação",
+      "theme": [
+        "Vigilância sanitária",
+        "Medicamentos e farmácia"
+      ],
+      "relevance": "baixa",
+      "municipal_mentions": [],
+      "value": "",
+      "deadline": "",
+      "snippet": "Altera a Instrução Normativa Anvisa nº 1, de 28 de fevereiro de 2014, que dispõe sobre a lista de medicamentos liberados para importação em caráter excepcional.",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=INM&numeroAto=00000482&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=9434&cod_modulo=310&pesquisa=true"
+    },
+    {
+      "source": "AnvisaLegis",
+      "agency": "Agência Nacional de Vigilância Sanitária",
+      "number": "483",
+      "date": "2026-12-17",
+      "title": "Alterador Instrução Normativa Anvisa nº 483, de 17/12/2026 Altera a Instrução Normativa - IN nº 411, de 17 de dezembro de 2025, que dispõe sobre o controle de resíduos de agrotóxicos e afins em fitoterápicos.",
+      "ementa": "Altera a Instrução Normativa - IN nº 411, de 17 de dezembro de 2025, que dispõe sobre o controle de resíduos de agrotóxicos e afins em fitoterápicos.",
+      "type": "regulamentação",
+      "theme": [
+        "Vigilância sanitária"
+      ],
+      "relevance": "baixa",
+      "municipal_mentions": [],
+      "value": "",
+      "deadline": "",
+      "snippet": "Altera a Instrução Normativa - IN nº 411, de 17 de dezembro de 2025, que dispõe sobre o controle de resíduos de agrotóxicos e afins em fitoterápicos.",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=INM&numeroAto=00000483&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=9434&cod_modulo=310&pesquisa=true"
     }
   ]
 }
