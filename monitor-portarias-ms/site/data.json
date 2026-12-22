@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:11:25+00:00",
+  "updated_at": "2026-12-22T19:31:31+00:00",
   "records": [
     {
       "source": "Ministério da Saúde — gov.br",
@@ -577,6 +577,27 @@
       "deadline": "",
       "snippet": "Altera a Instrução Normativa - IN nº 411, de 17 de dezembro de 2025, que dispõe sobre o controle de resíduos de agrotóxicos e afins em fitoterápicos.",
       "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=INM&numeroAto=00000483&seqAto=000&valorAno=2026&orgao=DC/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=9434&cod_modulo=310&pesquisa=true"
+    },
+    {
+      "source": "AnvisaLegis",
+      "agency": "Agência Nacional de Vigilância Sanitária",
+      "number": "1052",
+      "date": "2026-12-18",
+      "title": "Alterador Resolução da Diretoria Colegiada Anvisa nº 1.052, de 18/12/2026 Dispõe sobre a atualização do Anexo I (Listas de Substâncias Entorpecentes, Psicotrópicas, Precursoras e Outras sob Controle Especial) da Portaria SVS/MS nº 344, de 12 de maio de 1998.",
+      "ementa": "Dispõe sobre a atualização do Anexo I (Listas de Substâncias Entorpecentes, Psicotrópicas, Precursoras e Outras sob Controle Especial) da Portaria SVS/MS nº 344, de 12 de maio de 1998.",
+      "type": "habilitação",
+      "theme": [
+        "Vigilância sanitária",
+        "Serviços de saúde",
+        "Medicamentos e farmácia",
+        "Alimentos"
+      ],
+      "relevance": "baixa",
+      "municipal_mentions": [],
+      "value": "",
+      "deadline": "",
+      "snippet": "Dispõe sobre a atualização do Anexo I (Listas de Substâncias Entorpecentes, Psicotrópicas, Precursoras e Outras sob Controle Especial) da Portaria SVS/MS nº 344, de 12 de maio de 1998.",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00001052&seqAto=000&valorAno=2026&orgao=RDC/DC/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=9434&cod_modulo=310&pesquisa=true"
     },
     {
       "source": "AnvisaLegis",
