@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:45:57+00:00",
+  "updated_at": "2026-12-29T20:12:26+00:00",
   "records": [
     {
       "source": "Ministério da Saúde — gov.br",
@@ -734,6 +734,31 @@
       "deadline": "",
       "snippet": "Dispõe sobre o uso do Sistema Eletrônico de Informações (SEI) para usuários externos no âmbito da Agência Nacional de Vigilância Sanitária (Anvisa). Nota: Essa Portaria entra em vigor trinta dias após a data de sua publicação.",
       "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=POR&numeroAto=00001379&seqAto=000&valorAno=2026&orgao=ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=9434&cod_modulo=310&pesquisa=true"
+    },
+    {
+      "source": "AnvisaLegis",
+      "agency": "Agência Nacional de Vigilância Sanitária",
+      "number": "1053",
+      "date": "2026-12-28",
+      "title": "À Entrar em Vigor Resolução da Diretoria Colegiada Anvisa nº 1.053, de 28/12/2026 Altera a Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, que aprova e promulga o Regimento Interno da Agência Nacional de Vigilância Sanitária - Anvisa. Nota: Essa Resolução entra em vigor em 30 de dezembro de 2026.",
+      "ementa": "Altera a Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, que aprova e promulga o Regimento Interno da Agência Nacional de Vigilância Sanitária - Anvisa. Nota: Essa Resolução entra em vigor em 30 de dezembro de 2026.",
+      "type": "habilitação",
+      "theme": [
+        "Vigilância sanitária",
+        "Serviços de saúde",
+        "Medicamentos e farmácia",
+        "Alimentos",
+        "Dispositivos e produtos para saúde",
+        "Vigilância epidemiológica e imunização"
+      ],
+      "relevance": "baixa",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "Altera a Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, que aprova e promulga o Regimento Interno da Agência Nacional de Vigilância Sanitária - Anvisa. Nota: Essa Resolução entra em vigor em 30 de dezembro de 2026.",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00001053&seqAto=000&valorAno=2026&orgao=RDC/DC/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=9434&cod_modulo=310&pesquisa=true"
     }
   ]
 }
