@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:12:26+00:00",
+  "updated_at": "2026-12-30T19:45:33+00:00",
   "records": [
     {
       "source": "Ministério da Saúde — gov.br",
@@ -759,6 +759,51 @@
       "deadline": "",
       "snippet": "Altera a Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, que aprova e promulga o Regimento Interno da Agência Nacional de Vigilância Sanitária - Anvisa. Nota: Essa Resolução entra em vigor em 30 de dezembro de 2026.",
       "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00001053&seqAto=000&valorAno=2026&orgao=RDC/DC/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=9434&cod_modulo=310&pesquisa=true"
+    },
+    {
+      "source": "AnvisaLegis",
+      "agency": "Agência Nacional de Vigilância Sanitária",
+      "number": "1053",
+      "date": "2026-12-28",
+      "title": "Alterador Resolução da Diretoria Colegiada Anvisa nº 1.053, de 28/12/2026 Altera a Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, que aprova e promulga o Regimento Interno da Agência Nacional de Vigilância Sanitária - Anvisa.",
+      "ementa": "Altera a Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, que aprova e promulga o Regimento Interno da Agência Nacional de Vigilância Sanitária - Anvisa.",
+      "type": "habilitação",
+      "theme": [
+        "Vigilância sanitária",
+        "Serviços de saúde",
+        "Medicamentos e farmácia",
+        "Alimentos",
+        "Dispositivos e produtos para saúde",
+        "Vigilância epidemiológica e imunização"
+      ],
+      "relevance": "baixa",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "Altera a Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, que aprova e promulga o Regimento Interno da Agência Nacional de Vigilância Sanitária - Anvisa.",
+      "url": "https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&tipo=RDC&numeroAto=00001053&seqAto=000&valorAno=2026&orgao=RDC/DC/ANVISA/MS&codTipo=&desItem=&desItemFim=&cod_menu=9434&cod_modulo=310&pesquisa=true"
+    },
+    {
+      "source": "Secretaria de Estado de Saúde de Minas Gerais",
+      "agency": "Secretaria de Estado de Saúde de Minas Gerais",
+      "number": "12.844",
+      "date": "2026-12-30",
+      "title": "Cofinanciamento da assistência farmacêutica define repasse de R$ 14,5 milhões ao Norte de Minas em 2027",
+      "ementa": "Levando em conta a gestão tripartite do Sistema Único de Saúde (SUS) envolvendo os governos federal, estaduais e municipais, para […]",
+      "type": "repasse",
+      "theme": [
+        "Medicamentos e farmácia"
+      ],
+      "relevance": "média",
+      "municipal_mentions": [
+        "municípios"
+      ],
+      "value": "",
+      "deadline": "",
+      "snippet": "Levando em conta a gestão tripartite do Sistema Único de Saúde (SUS) envolvendo os governos federal, estaduais e municipais, para […]",
+      "url": "https://www.saude.mg.gov.br/noticias/cofinanciamento-da-assistencia-farmaceutica-define-repasse-de-r-145-milhoes-ao-norte-de-minas-em-2027/"
     }
   ]
 }
